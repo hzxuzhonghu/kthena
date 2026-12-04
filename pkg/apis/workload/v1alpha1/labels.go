@@ -35,4 +35,9 @@ const (
 
 	// InPlaceUpdateStateAnnotationKey is the pod annotation that records in-place update state.
 	InPlaceUpdateStateAnnotationKey = "modelserving.volcano.sh/inplace-update-state"
+
+	// GroupReadyConditionType is the Pod readiness gate condition managed on entry Pods
+	// when a Role has worker Pods (workerReplicas > 0). It transitions to True only after
+	// all required worker Pods in the same Role instance are running and ready.
+	GroupReadyConditionType = "modelserving.volcano.sh/group-ready"
 )
